@@ -679,6 +679,10 @@ h2 {
     transform 0.14s ease;
 }
 
+.project-links a.link-amber {
+  color: var(--amber);
+}
+
 .project-links a:hover {
   color: var(--text-hi);
   transform: translateX(2px);
