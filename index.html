@@ -122,8 +122,8 @@
 
         <figcaption id="stream-caption">
           Each cell is one token of a 200-token response. The percentages come from a measured run with a synthetic
-          producer; this replay only illustrates them and is not a live run.
-          Disconnect to halt over 250 HTTP trials: p50 0.68 ms, p99 1.41 ms.
+          producer that ignores disconnects; this replay only illustrates them. On a real local
+          model (Ollama), 50 of 50 disconnects were confirmed and the server stopped every time.
         </figcaption>
       </figure>
     </section>
@@ -206,7 +206,7 @@
         <div class="work-facts">
           <div class="ruler" data-reveal role="img"
                aria-label="Cancel latency on a scale of 0 to 1.5 milliseconds: p50 0.68, p95 1.15, p99 1.41">
-            <p class="ruler-title">Disconnect to producer halted, 250 HTTP trials</p>
+            <p class="ruler-title">Disconnect to producer halted, 250 synthetic HTTP trials</p>
             <div class="ruler-track">
               <span class="mk" style="--p:45.3%"><b>p50</b>0.68 ms</span>
               <span class="mk" style="--p:76.7%"><b>p95</b>1.15 ms</span>
@@ -217,7 +217,7 @@
           <dl class="facts">
             <div><dt>Non-cooperative producers halted</dt><dd>200 of 200, 0 tokens after cancel</dd></div>
             <div><dt>Tests</dt><dd>55 passing, 91.5% coverage, 20 of 20 runs flake-free</dd></div>
-            <div><dt>Speculative buffer under a slow consumer</dt><dd>peak 8 tokens, limit 8</dd></div>
+            <div><dt>Real model (Ollama, qwen2.5:3b)</dt><dd>50 of 50 disconnects confirmed, 0 kept generating</dd></div>
             <div><dt>Throughput</dt><dd>about 61k tokens/s across 200 synthetic streams</dd></div>
           </dl>
         </div>
@@ -225,10 +225,12 @@
         <details class="notes">
           <summary>Method and caveats</summary>
           <ul>
-            <li>Latency was measured against a synthetic producer, not a real model, on Windows with Python 3.14. 0 failures in 250 trials.</li>
-            <li>Tokens prevented come from a synthetic 200-token producer. Aborting after 20, 50, 100 and 150 tokens saved 88, 72, 48 and 24% of the stream; the cells above are that percentage drawn out of 200.</li>
+            <li>The 0.68 / 1.15 / 1.41 ms latency was measured against a synthetic producer on Windows with Python 3.14, 0 failures in 250 trials. It is the time to stop the producer inside the process, not the time for a model server to stop.</li>
+            <li>Tokens prevented come from a synthetic 200-token producer that ignores disconnects. Aborting after 20, 50, 100 and 150 tokens saved 88, 72, 48 and 24% of the stream; the cells above are that percentage drawn out of 200.</li>
             <li>Throughput is the median across 200 synthetic streams. An earlier run reported about 79k tokens/s that I could not reproduce, so treat the figure as indicative.</li>
-            <li>Receipts are kept in memory. The Ollama adapter is tested against a fake local HTTP server; the real model was only used in manual benchmarks.</li>
+            <li>Real-model run: Ollama 0.40.19 with qwen2.5:3b on a laptop RTX 3050 (6 GB), Windows 11, sequential trials. Disconnecting after 20 tokens, producer cancellation was confirmed 50 of 50 times (p50 0.25 ms in-process) and Ollama logged a cancel every time. The server generated about 5 tokens past each abort point (25 at a 20-token abort).</li>
+            <li>A plain client that simply closes its connection also stopped Ollama (0 of 50 still generating, 21 tokens at a 20-token abort), so on a local Ollama, StreamGuard does not save extra tokens over a correctly closed plain client. What it adds there is confirmed task completion and per-stream receipts. The large savings apply to producers that ignore disconnects.</li>
+            <li>Receipts are kept in memory. A full 800-word essay prompt ran 1,243 to 2,344 tokens across 10 unseeded baseline runs, so any saved percentage depends on that baseline. The run was single-machine and was not repeated.</li>
             <li>The Docker setup was not re-run in the latest audit.</li>
           </ul>
         </details>
