@@ -3,519 +3,541 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0C0D0E" />
-  <title>Ankit Yadav - Backend & AI Systems Engineer</title>
+  <meta name="theme-color" content="#0E1113" />
+  <title>Ankit Yadav, Backend and AI Systems</title>
   <meta
     name="description"
-    content="Ankit Yadav. Backend engineering, AI/LLM integration, agentic systems - Python, FastAPI, PostgreSQL."
+    content="Ankit Yadav builds backend and AI infrastructure in Python: async LLM stream control published on PyPI, multi-agent trading research, real-time energy control and video tooling. Benchmarks and caveats are published with the code."
   />
+  <link rel="canonical" href="https://ankit-yadav-03.github.io/portfolio/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ankit Yadav, Backend and AI Systems" />
+  <meta
+    property="og:description"
+    content="Backend and AI infrastructure in Python, with measurements, tests and known limits published next to the code."
+  />
+  <meta property="og:url" content="https://ankit-yadav-03.github.io/portfolio/" />
+  <meta name="twitter:card" content="summary" />
+
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E1113'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%233CC4B2'%3Eay%3C/text%3E%3C/svg%3E"
+  />
+
+  <script>
+    document.documentElement.classList.add("js");
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("motion");
+    }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ankit Yadav",
+      "url": "https://ankit-yadav-03.github.io/portfolio/",
+      "email": "mailto:ankit.ydv989@gmail.com",
+      "jobTitle": "Backend and AI systems developer",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "Delhi Technological University" },
+      "sameAs": [
+        "https://github.com/Ankit-Yadav-03",
+        "https://www.linkedin.com/in/ankit-yadav-72014b378",
+        "https://pypi.org/project/streamguard-asyncio/"
+      ]
+    }
+  </script>
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
 
-  <header>
-    <nav aria-label="Primary navigation">
-      <a href="#home" class="logo">ankit<span>.</span>yadav</a>
-
+  <header class="site-header">
+    <nav aria-label="Primary">
+      <a class="wordmark" href="#home" aria-label="Ankit Yadav, back to top">ankit.yadav</a>
       <ul>
-        <li><a href="#about">about</a></li>
-        <li><a href="#projects">projects</a></li>
-        <li><a href="#skills">skills</a></li>
-        <li><a href="#contact">contact</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="nav-resume"><a href="Ankit_Yadav_Resume.pdf" download>Resume</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
+  <main id="main">
 
-    <!-- ─── Hero ─── -->
-    <section id="home" class="hero reveal">
-
-      <div class="hero-eyebrow">
-        <span class="status-dot"></span>
-        backend · AI systems · agentic infrastructure
-      </div>
-
-      <h1>Ankit Yadav</h1>
-
-      <p class="role">
-        I build <span class="hi">backend systems and AI infrastructure</span>
-        for real-world problems - from multi-agent market systems to
-        APIs and decision infrastructure.
-      </p>
-
-      <div class="terminal" aria-label="Engineering profile terminal">
-        <div class="terminal-bar">
-          <span class="dot"></span>
-          <span class="dot"></span>
-          <span class="dot"></span>
-          <span class="terminal-title">ankit@systems:~</span>
-        </div>
-
-        <div class="terminal-body">
-          <p><span class="prompt">$</span> whoami</p>
-          <p class="out">second-year B.Tech IT @ DTU - backend systems &amp; agentic AI since 2025</p>
-
-          <p><span class="prompt">$</span> stack</p>
-          <p class="out">python · fastapi · sql · asyncio · llm integration · rest APIs</p>
-
-          <p><span class="prompt">$</span> strongest_at</p>
-          <p class="out">backend dev · agentic AI · API design · system architecture · automation</p>
-
-          <p><span class="prompt">$</span> status<span class="cursor"></span></p>
-          <p class="out">building systems, shipping projects, learning from real constraints</p>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-copy">
+        <h1>Ankit Yadav</h1>
+        <p class="lede">
+          I build backend and AI infrastructure, and I publish the measurements, tests and known
+          limits next to the code.
+        </p>
+        <p class="hero-meta">
+          Second-year B.Tech in Information Technology at Delhi Technological University.
+          Looking for a backend, Python or AI engineering internship.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">See the projects</a>
+          <a class="btn" href="Ankit_Yadav_Resume.pdf" download>Download resume</a>
+          <a class="btn btn-quiet" href="https://github.com/Ankit-Yadav-03" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
 
-      <div class="hero-links">
-        <a href="#projects" class="btn">View projects <span>↓</span></a>
-        <a
-          href="https://github.com/ankit-yadav-03"
-          class="btn btn-ghost"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          GitHub ↗
-        </a>
-      </div>
+      <figure class="stream" id="stream" aria-labelledby="stream-caption">
+        <div class="stream-head">
+          <span class="stream-title">StreamGuard, client disconnects mid-stream</span>
+          <div class="chips" role="group" aria-label="Choose when the client disconnects">
+            <span class="chips-label" id="chips-label">Abort after</span>
+            <button type="button" class="chip" data-abort="20" aria-pressed="true">20</button>
+            <button type="button" class="chip" data-abort="50" aria-pressed="false">50</button>
+            <button type="button" class="chip" data-abort="100" aria-pressed="false">100</button>
+            <button type="button" class="chip" data-abort="150" aria-pressed="false">150</button>
+          </div>
+        </div>
 
-      <div class="hero-scroll-hint">
-        <span class="scroll-line"></span>
-        <span>scroll to explore</span>
-      </div>
+        <div class="token-grid" id="tokenGrid" aria-hidden="true"></div>
 
-    </section>
-
-
-    <!-- ─── About ─── -->
-    <section id="about" class="section reveal">
-      <div class="section-heading">
-        <span class="section-index">01</span>
-        <h2>About</h2>
-      </div>
-
-      <div class="about-grid">
-        <p class="about-text">
-          I'm a second-year Information Technology student at Delhi Technological University.
-          I build backend systems and AI agents end-to-end - not tutorials, not toy CRUD apps,
-          but things with real constraints: multi-tenant data isolation, regulatory tariff math,
-          async scraping pipelines, and multi-agent orchestration on constrained hardware.
+        <div class="readout" aria-hidden="true">
+          <div class="r r-gen"><span class="r-num" id="rGen">24</span><span class="r-label">tokens generated</span></div>
+          <div class="r r-prevented"><span class="r-num" id="rPrevented">176</span><span class="r-label">never generated</span></div>
+          <div class="r r-pct"><span class="r-num" id="rPct">88%</span><span class="r-label">of the stream saved</span></div>
+        </div>
+        <p class="sr-only" id="streamSummary" role="status">
+          Abort after 20 tokens: 24 tokens generated, 176 never generated, 88 percent saved.
         </p>
 
-        <p class="about-text">
-          Every project here is independently built and fully my own - the architecture decisions,
-          the code, and the mistakes. I'm early in my career and I know it. What I can show is
-          that I finish what I start and I can reason about a system from data model to deployment.
-        </p>
-      </div>
+        <figcaption id="stream-caption">
+          Each cell is one token of a 200-token response. The percentages come from a measured run with a synthetic
+          producer; this replay only illustrates them and is not a live run.
+          Disconnect to halt over 250 HTTP trials: p50 0.68 ms, p99 1.41 ms.
+        </figcaption>
+      </figure>
+    </section>
 
-      <div class="stack-bar" aria-label="Core technology stack">
-        <span class="stack-label">core stack</span>
-        <span class="stack-tag strong">Python</span>
-        <span class="stack-tag strong">FastAPI</span>
-        <span class="stack-tag strong">SQL</span>
-        <span class="stack-tag strong">Agentic AI</span>
-        <span class="stack-tag strong">LLM Integration</span>
-        <span class="stack-tag strong">AsyncIO</span>
-        <span class="stack-tag strong">REST APIs</span>
-        <span class="stack-tag strong">WebSockets</span>
-        <span class="stack-tag">Next.js</span>
-        <span class="stack-tag">Tailwind CSS</span>
-        <span class="stack-tag">RAG</span>
-        <span class="stack-tag">Ollama</span>
-        <span class="stack-tag">ChromaDB</span>
-        <span class="stack-tag">Vercel</span>
-        <span class="stack-tag">Render</span>
-        <span class="stack-tag">Docker</span>
-        <span class="stack-tag">Git</span>
-        <span class="stack-tag">Web Scraping</span>
-        <span class="stack-tag">NumPy</span>
-        <span class="stack-tag">Pandas</span>
-        <span class="stack-tag">scikit-learn</span>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2>About</h2>
+      <div class="about">
+        <div class="prose">
+          <p>
+            I'm a second-year Information Technology student at Delhi Technological University.
+            I build backend systems and AI infrastructure end to end: async streaming control,
+            multi-agent LLM pipelines, real-time energy control and media tooling. They are
+            built around real constraints such as cancellation, crash recovery, tariff rules and
+            constrained hardware, not tutorial CRUD apps.
+          </p>
+          <p>
+            Every project here is independently built and mine: the architecture decisions, the
+            code and the mistakes. I audit my own claims against the code and keep the caveats
+            public. I'm early in my career and I know it. What I can show is that I finish what I
+            start and can reason about a system from the data model to deployment.
+          </p>
+        </div>
+
+        <dl class="principles">
+          <div>
+            <dt>Measure before claiming</dt>
+            <dd>Numbers on this page come from recorded runs. The method and its limits sit under each project.</dd>
+          </div>
+          <div>
+            <dt>Test the failure path</dt>
+            <dd>Disconnects, kills, quota limits and malformed model output get tests, not only the happy path.</dd>
+          </div>
+          <div>
+            <dt>Say what didn't work</dt>
+            <dd>My trading strategy failed its own acceptance gates. The repo says so, and so does this page.</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
 
-    <!-- ─── Projects ─── -->
-    <section id="projects" class="section reveal">
-      <div class="section-heading">
-        <span class="section-index">02</span>
-        <h2>Selected Systems</h2>
-      </div>
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
 
-      <div class="projects-list">
+      <!-- StreamGuard -->
+      <article class="work work-lead" id="streamguard">
+        <div class="work-main">
+          <header class="work-head">
+            <h3>StreamGuard</h3>
+            <span class="status">Published on PyPI</span>
+          </header>
+          <p class="kicker">Cancellable LLM stream control in asyncio</p>
+          <p class="desc">
+            A control layer between an LLM and its client. When the client disconnects, it cancels
+            and awaits the producer task, so generation stops instead of silently burning tokens.
+            Bounded queues keep buffering in check, and per-stream receipts record produced,
+            committed and consumed token counts with lifecycle timestamps. It ships FastAPI
+            streaming, WebSocket and Prometheus endpoints with an Ollama adapter.
+          </p>
 
-        <!-- Featured / Star Project -->
-        <article class="project project-featured">
-
-          <div class="featured-label">
-            <span class="featured-marker"></span>
-            flagship project
+          <div class="install">
+            <code id="installCmd">pip install streamguard-asyncio</code>
+            <button type="button" class="copy" data-copy-target="installCmd">Copy</button>
+            <span class="sr-only" role="status" id="copyStatus"></span>
           </div>
 
-          <div class="project-main">
-            <div class="project-head">
-              <div>
-                <h3>NSE Trading Agent</h3>
-                <p class="project-kicker">Multi-agent LLM decision system, running in paper trading</p>
-              </div>
-              <span class="badge badge-amber">OPEN SOURCE</span>
+          <ul class="tags">
+            <li>Python</li><li>asyncio</li><li>FastAPI</li><li>WebSocket</li><li>Prometheus</li><li>Docker</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/Ankit-Yadav-03/Streamguard" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+            <a href="https://pypi.org/project/streamguard-asyncio/" target="_blank" rel="noopener noreferrer">PyPI package</a>
+            <a href="https://github.com/Ankit-Yadav-03/Streamguard/blob/main/docs/API.md" target="_blank" rel="noopener noreferrer">API docs</a>
+          </p>
+        </div>
+
+        <div class="work-facts">
+          <div class="ruler" data-reveal role="img"
+               aria-label="Cancel latency on a scale of 0 to 1.5 milliseconds: p50 0.68, p95 1.15, p99 1.41">
+            <p class="ruler-title">Disconnect to producer halted, 250 HTTP trials</p>
+            <div class="ruler-track">
+              <span class="mk" style="--p:45.3%"><b>p50</b>0.68 ms</span>
+              <span class="mk" style="--p:76.7%"><b>p95</b>1.15 ms</span>
+              <span class="mk end" style="--p:94%"><b>p99</b>1.41 ms</span>
             </div>
-
-            <p class="project-desc">
-              A multi-agent LLM system for Indian equities (NSE), built from scratch in Python.
-              Eight agents cover data ingestion, technical, fundamental and macro analysis,
-              orchestration, risk, execution and review. They are coordinated by FastAPI, with
-              ChromaDB for RAG memory. Gemini handles inference with a local Ollama fallback,
-              quota-aware call skipping and JSON retries. Risk rules (stop-losses, position and
-              sector limits, earnings blackouts, trading costs) sit outside the LLM.
-            </p>
-
-            <div class="architecture">
-              <div class="architecture-node">
-                <span>01</span>
-                <strong>Data</strong>
-                <small>market + news</small>
-              </div>
-              <span class="architecture-arrow">→</span>
-              <div class="architecture-node">
-                <span>02</span>
-                <strong>Analysis</strong>
-                <small>technical · fundamental · macro</small>
-              </div>
-              <span class="architecture-arrow">→</span>
-              <div class="architecture-node">
-                <span>03</span>
-                <strong>Orchestration</strong>
-                <small>LLM decision · RAG memory</small>
-              </div>
-              <span class="architecture-arrow">→</span>
-              <div class="architecture-node">
-                <span>04</span>
-                <strong>Risk &amp; Execution</strong>
-                <small>hard rules · paper orders · review</small>
-              </div>
-            </div>
-
-            <ul class="tags">
-              <li>Python</li>
-              <li>FastAPI</li>
-              <li>Ollama</li>
-              <li>RAG / ChromaDB</li>
-              <li>Agentic AI</li>
-              <li>AsyncIO</li>
-              <li>SQLite</li>
-              <li>NSE/BSE</li>
-            </ul>
+            <div class="ruler-scale"><span>0</span><span>1.5 ms</span></div>
           </div>
+          <dl class="facts">
+            <div><dt>Non-cooperative producers halted</dt><dd>200 of 200, 0 tokens after cancel</dd></div>
+            <div><dt>Tests</dt><dd>55 passing, 91.5% coverage, 20 of 20 runs flake-free</dd></div>
+            <div><dt>Speculative buffer under a slow consumer</dt><dd>peak 8 tokens, limit 8</dd></div>
+            <div><dt>Throughput</dt><dd>about 61k tokens/s across 200 synthetic streams</dd></div>
+          </dl>
+        </div>
 
-          <div class="project-side">
-            <div class="project-number">01</div>
-            <div class="project-links">
-              <a
-                class="link-amber"
-                href="https://github.com/Ankit-Yadav-03/AI-Trading-Agent"
-                target="_blank"
-                rel="noopener noreferrer"
-              >Source on GitHub →</a>
+        <details class="notes">
+          <summary>Method and caveats</summary>
+          <ul>
+            <li>Latency was measured against a synthetic producer, not a real model, on Windows with Python 3.14. 0 failures in 250 trials.</li>
+            <li>Tokens prevented come from a synthetic 200-token producer. Aborting after 20, 50, 100 and 150 tokens saved 88, 72, 48 and 24% of the stream; the cells above are that percentage drawn out of 200.</li>
+            <li>Throughput is the median across 200 synthetic streams. An earlier run reported about 79k tokens/s that I could not reproduce, so treat the figure as indicative.</li>
+            <li>Receipts are kept in memory. The Ollama adapter is tested against a fake local HTTP server; the real model was only used in manual benchmarks.</li>
+            <li>The Docker setup was not re-run in the latest audit.</li>
+          </ul>
+        </details>
+      </article>
+
+
+      <!-- NSE Trading Agent -->
+      <article class="work" id="nse-agent">
+        <div class="work-main">
+          <header class="work-head">
+            <h3>NSE Trading Agent</h3>
+            <span class="status">Public repository</span>
+          </header>
+          <p class="kicker">Multi-agent LLM research system for Indian equities</p>
+          <p class="desc">
+            Built from scratch in Python with no agent frameworks. Eight wired agents are
+            coordinated by an orchestrator behind a FastAPI service. Gemini handles inference with a local Ollama
+            fallback, quota-aware call skipping and bounded JSON retries. Hard risk rules
+            (stop-losses, position limits, earnings blackouts, Indian delivery costs)
+            sit outside the LLM, and a 10-fold backtest harness with coded pass/fail gates tests
+            the strategy before anything trades.
+          </p>
+
+          <ol class="flow" data-reveal aria-label="Pipeline stages">
+            <li style="--i:0"><strong>Ingest</strong><span>NSE data, 2.9M rows</span></li>
+            <li style="--i:1"><strong>Analyse</strong><span>specialist agents</span></li>
+            <li style="--i:2"><strong>Decide</strong><span>LLM orchestrator, memory</span></li>
+            <li style="--i:3"><strong>Gate and act</strong><span>risk rules, broker, review</span></li>
+          </ol>
+
+          <ul class="tags">
+            <li>Python</li><li>FastAPI</li><li>asyncio</li><li>Gemini</li><li>Ollama</li><li>ChromaDB</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/Ankit-Yadav-03/AI-Trading-Agent" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+          </p>
+        </div>
+
+        <div class="work-facts">
+          <dl class="facts">
+            <div><dt>Code</dt><dd>8 agents, about 20k lines of Python</dd></div>
+            <div><dt>Data</dt><dd>2.9M NSE rows, 50 stocks, 15 corporate-action adjustments</dd></div>
+            <div><dt>Tests</dt><dd>125 offline, 83 to 100% coverage on the core modules, 5 of 5 deliberate bugs caught</dd></div>
+            <div><dt>Backtest result</dt><dd>failed its own gates: profit factor 1.01, 5 of 10 folds positive</dd></div>
+          </dl>
+        </div>
+
+        <details class="notes">
+          <summary>Method and caveats</summary>
+          <ul>
+            <li>The 125 tests run offline. Coverage is 83 to 100% on the cost model, corporate actions, risk rules, backtest engine, LLM routing, quota manager and Upstox client, but only 25.5% overall, so much of the rest is not covered yet.</li>
+            <li>Mutation check: 5 of 5 deliberate bugs were caught by the tests. Writing the tests also exposed and fixed four real bugs.</li>
+            <li>Backtest variant A: 268 trades, −1.2% net of Indian delivery costs, every fold run in-sample. The benchmark is a survivorship-flattered equal-weight proxy, not the Nifty 50. This is a harness, not evidence of an edge.</li>
+            <li>The agent has not placed a paper order yet (0 in the database), so it has no live track record. The Zerodha broker is a stub; Upstox is the working integration.</li>
+            <li>ChromaDB memory is wired in, and retrieval only switches on after 10 stored trade memories. There are 0 so far.</li>
+          </ul>
+        </details>
+      </article>
+
+
+      <!-- Peakpilot -->
+      <article class="work" id="peakpilot">
+        <div class="work-main">
+          <header class="work-head">
+            <h3>Peakpilot</h3>
+            <span class="status">Public repository</span>
+          </header>
+          <p class="kicker">Real-time peak-demand control for industrial electricity consumers</p>
+          <p class="desc">
+            Backend for a performance-contract system aimed at high-tension industrial consumers in
+            Delhi NCR. A 17-stage async per-tick pipeline turns meter readings into maximum-demand
+            (MDI) projections and load-control recommendations, with DERC tariff rules built into the
+            billing logic. Modbus TCP, MQTT and simulated
+            meter readers feed it, and results stream over 10 REST endpoints and a WebSocket.
+          </p>
+          <ul class="tags">
+            <li>Python</li><li>FastAPI</li><li>WebSocket</li><li>SQLite WAL</li><li>Modbus TCP</li><li>MQTT</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/Ankit-Yadav-03/Peakpilot" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+          </p>
+        </div>
+
+        <div class="work-facts">
+          <div class="ruler" data-reveal role="img"
+               aria-label="Per-tick latency on a scale of 0 to 50 milliseconds: p50 7.7, p95 26.3, p99 49.6">
+            <p class="ruler-title">Per-tick pipeline latency, 10,000 simulated ticks</p>
+            <div class="ruler-track">
+              <span class="mk" style="--p:15.4%"><b>p50</b>7.7 ms</span>
+              <span class="mk" style="--p:52.6%"><b>p95</b>26.3 ms</span>
+              <span class="mk end" style="--p:99.2%"><b>p99</b>49.6 ms</span>
             </div>
+            <div class="ruler-scale"><span>0</span><span>50 ms</span></div>
           </div>
+          <dl class="facts">
+            <div><dt>Throughput</dt><dd>about 81 ticks/s on the simulator</dd></div>
+            <div><dt>Durability</dt><dd>100 hard process kills, 0 acknowledged writes lost</dd></div>
+            <div><dt>Interfaces</dt><dd>10 REST endpoints, 1 WebSocket stream</dd></div>
+          </dl>
+        </div>
 
-        </article>
-
-
-        <!-- StreamGuard -->
-        <article class="project">
-
-          <div class="project-main">
-            <div class="project-head">
-              <div>
-                <h3>StreamGuard</h3>
-                <p class="project-kicker">Self-hosted LLM streaming control plane</p>
-              </div>
-              <span class="badge badge-active">Open source</span>
-            </div>
-
-            <p class="project-desc">
-              A self-hosted control plane for LLM token streaming. Sits between model and client
-              to halt token production the moment a user disconnects - eliminating silent token burn,
-              unbounded buffer growth, and unattributed cost spikes. Enforces accounting invariants
-              (produced ≥ committed ≥ consumed) and emits per-stream receipts with full lifecycle
-              timestamps, covered by unit and integration tests against a live Ollama backend.
-            </p>
-
-            <ul class="tags">
-              <li>Python</li>
-              <li>FastAPI</li>
-              <li>WebSocket</li>
-              <li>AsyncIO</li>
-              <li>Ollama</li>
-              <li>Docker</li>
-            </ul>
-          </div>
-
-          <div class="project-side">
-            <div class="project-number">02</div>
-            <div class="project-links">
-              <a
-                href="https://github.com/Ankit-Yadav-03/Streamguard"
-                target="_blank"
-                rel="noopener noreferrer"
-              >Source on GitHub →</a>
-            </div>
-          </div>
-
-        </article>
+        <details class="notes">
+          <summary>Method and caveats</summary>
+          <ul>
+            <li>All timing comes from a deterministic simulator on one machine, not live meters.</li>
+            <li>The kill test is a process kill during writes, not a power-loss test. A known issue: replay time grows faster than linearly (10k events 5.4 s, 100k events 189 s).</li>
+            <li>The billing code matched 3 hand-worked cases. That checks consistency with the formula in the repo, not that the current regulations are encoded correctly.</li>
+            <li>MDI projection error on the simulator is 16% MAPE, and I haven't compared it to a naive baseline yet. The test suite is small: 6 tests, 46% coverage.</li>
+          </ul>
+        </details>
+      </article>
 
 
-        <!-- Krayadhi -->
-        <article class="project">
+      <!-- vedit-kit -->
+      <article class="work" id="vedit-kit">
+        <div class="work-main">
+          <header class="work-head">
+            <h3>vedit-kit</h3>
+            <span class="status">Source-available</span>
+          </header>
+          <p class="kicker">Stateful command-line video editing toolkit</p>
+          <p class="desc">
+            An edit is a timeline JSON that is validated and rendered by an FFmpeg pipeline with
+            29 transitions and 7 effects. NumPy and OpenCV analysis measures cuts and music tempo;
+            an optional local Ollama vision pass is kept separate from the measured data. Review, authorization, approval and
+            export are gated, hash-checked state operations.
+          </p>
+          <ul class="tags">
+            <li>Python</li><li>OpenCV</li><li>NumPy</li><li>FFmpeg</li><li>pytest</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/Ankit-Yadav-03/vedit-kit" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+          </p>
+        </div>
 
-          <div class="project-main">
-            <div class="project-head">
-              <div>
-                <h3>Krayadhi</h3>
-                <p class="project-kicker">AI procurement intelligence platform</p>
-              </div>
-              <span class="badge badge-active">Hackathon build</span>
-            </div>
+        <div class="work-facts">
+          <dl class="facts">
+            <div><dt>Render</dt><dd>36.6 s to export a 29.9 s 1080p30 H.264 edit on CPU</dd></div>
+            <div><dt>Analysis, synthetic ground truth</dt><dd>19 of 19 cuts found exactly, tempo within 0.03 BPM</dd></div>
+            <div><dt>Tests</dt><dd>6 passed, 1 skipped, 80% line coverage</dd></div>
+          </dl>
+        </div>
 
-            <p class="project-desc">
-              AI procurement intelligence platform. An asynchronous vendor-discovery pipeline
-              scrapes IndiaMART, TradeIndia, and Google Maps via Playwright, with structured LLM
-              extraction (Gemini 2.5 Flash) for supplier ranking and ROI comparison.
-            </p>
-
-            <ul class="tags">
-              <li>FastAPI</li>
-              <li>aiosqlite</li>
-              <li>Playwright</li>
-              <li>Gemini API</li>
-            </ul>
-          </div>
-
-          <div class="project-side">
-            <div class="project-number">03</div>
-            <div class="project-links">
-              <a
-                href="https://procureiq-vakx.onrender.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >Live demo →</a>
-            </div>
-          </div>
-
-        </article>
-
-
-        <!-- Peakpilot -->
-        <article class="project">
-
-          <div class="project-main">
-            <div class="project-head">
-              <div>
-                <h3>Peakpilot</h3>
-                <p class="project-kicker">Industrial energy decision infrastructure</p>
-              </div>
-              <span class="badge badge-active">Open source</span>
-            </div>
-
-            <p class="project-desc">
-              Backend for a performance-contract system targeting high-tension industrial electricity
-              consumers in Delhi NCR. A 14-step per-tick pipeline handles real-time load ingestion,
-              DERC tariff calculation, and time-of-day load scheduling - tariff logic verified against
-              primary BRPL/BYPL/TPDDL regulatory filings, not estimates.
-            </p>
-
-            <ul class="tags">
-              <li>FastAPI</li>
-              <li>WebSocket</li>
-              <li>Async Python</li>
-              <li>DERC tariff modeling</li>
-            </ul>
-          </div>
-
-          <div class="project-side">
-            <div class="project-number">04</div>
-            <div class="project-links">
-              <a
-                href="https://github.com/Ankit-Yadav-03/Peakpilot"
-                target="_blank"
-                rel="noopener noreferrer"
-              >Source on GitHub →</a>
-            </div>
-          </div>
-
-        </article>
+        <details class="notes">
+          <summary>Method and caveats</summary>
+          <ul>
+            <li>Accuracy checks use synthetic clips only. Real-footage accuracy isn't measured. Tempo detection showed a steady 14 ms early bias and missed the beat at t=0.</li>
+            <li>Of 39 malformed timelines, 29 were rejected cleanly, 8 were accepted (3 with unknown keys silently ignored) and 2 crashed the validator. Those are open bugs; it is not a strict schema yet.</li>
+            <li>A fresh install resolved OpenCV 5.x, which broke the ground-truth test; the requirements are now pinned below 5. A documented constant-zoom setting crashed validation and is fixed.</li>
+            <li>NVENC hardware encoding did not work on my machine, so renders ran on CPU. The licence is PolyForm Noncommercial: the source is available, but it is not open source.</li>
+          </ul>
+        </details>
+      </article>
 
 
-        <!-- Receivables Copilot -->
-        <article class="project">
+      <h3 class="subhead">Also built</h3>
 
-          <div class="project-main">
-            <div class="project-head">
-              <div>
-                <h3>Receivables Copilot</h3>
-                <p class="project-kicker">Multi-tenant invoice follow-up automation</p>
-              </div>
-              <span class="badge badge-dim">Independent build · completed</span>
-            </div>
+      <article class="work work-compact" id="krayadhi">
+        <div class="work-main">
+          <header class="work-head">
+            <h3>Krayadhi</h3>
+            <span class="status">Live demo</span>
+          </header>
+          <p class="desc">
+            AI procurement intelligence platform. An asynchronous vendor-discovery pipeline scrapes
+            IndiaMART, TradeIndia and Google Maps with Playwright, then uses structured Gemini 2.5
+            Flash extraction for supplier ranking and ROI comparison.
+          </p>
+          <ul class="tags"><li>FastAPI</li><li>aiosqlite</li><li>Playwright</li><li>Gemini API</li></ul>
+          <p class="links">
+            <a href="https://procureiq-vakx.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo</a>
+          </p>
+        </div>
+      </article>
 
-            <p class="project-desc">
-              Multi-tenant SaaS for invoice follow-up automation. Built to learn production
-              multi-tenancy properly - full auth, row-level security on Postgres, and a real
-              split-stack deployment, not a single-tenant demo.
-            </p>
-
-            <ul class="tags">
-              <li>Next.js</li>
-              <li>FastAPI</li>
-              <li>NeonDB / Postgres</li>
-              <li>Row-level security</li>
-            </ul>
-          </div>
-
-          <div class="project-side">
-            <div class="project-number">05</div>
-            <div class="project-links">
-              <a
-                href="https://receivables-copilot-frontend.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >Live demo →</a>
-            </div>
-          </div>
-
-        </article>
-
-      </div>
+      <article class="work work-compact" id="receivables">
+        <div class="work-main">
+          <header class="work-head">
+            <h3>Receivables Copilot</h3>
+            <span class="status">Demo stage</span>
+          </header>
+          <p class="desc">
+            Invoice follow-up app: Firebase authentication, a FastAPI backend, Postgres on Neon, CSV
+            invoice import and WhatsApp reminder links, deployed as a split stack. Users are separated
+            by application-level filters. It has no automated tests and no real users yet.
+          </p>
+          <ul class="tags"><li>FastAPI</li><li>Postgres (Neon)</li><li>Firebase Auth</li><li>JavaScript</li></ul>
+          <p class="links">
+            <a href="https://receivables-copilot-frontend.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+          </p>
+        </div>
+      </article>
     </section>
 
 
-    <!-- ─── Skills ─── -->
-    <section id="skills" class="section reveal">
-      <div class="section-heading">
-        <span class="section-index">03</span>
-        <h2>Skills</h2>
-      </div>
-
-      <div class="skills-grid">
-
-        <div class="skill-group">
-          <h4>Languages</h4>
-          <ul class="skill-list">
-            <li>Python</li>
-            <li>JavaScript</li>
-            <li>SQL</li>
-            <li>C</li>
-            <li>C++</li>
-            <li>HTML</li>
-            <li>CSS</li>
-          </ul>
-        </div>
-
-        <div class="skill-group">
-          <h4>Backend</h4>
-          <ul class="skill-list">
-            <li>FastAPI</li>
-            <li>REST APIs</li>
-            <li>WebSockets</li>
-            <li>AsyncIO</li>
-            <li>Multi-tenant architecture</li>
-            <li>Auth &amp; session management</li>
-            <li>Row-level security</li>
-          </ul>
-        </div>
-
-        <div class="skill-group">
-          <h4>AI &amp; Agentic Systems</h4>
-          <ul class="skill-list">
-            <li>LLM integration</li>
-            <li>Ollama</li>
-            <li>Gemini</li>
-            <li>OpenAI</li>
-            <li>RAG pipelines</li>
-            <li>ChromaDB</li>
-            <li>Multi-agent orchestration</li>
-            <li>Playwright scraping</li>
-          </ul>
-        </div>
-
-        <div class="skill-group">
-          <h4>Frontend</h4>
-          <ul class="skill-list">
-            <li>Next.js</li>
-            <li>Tailwind CSS</li>
-            <li>Vanilla JS</li>
-            <li>Responsive design</li>
-          </ul>
-        </div>
-
-        <div class="skill-group">
-          <h4>Data &amp; ML</h4>
-          <ul class="skill-list">
-            <li>PostgreSQL</li>
-            <li>SQLite</li>
-            <li>Supabase</li>
-            <li>NumPy</li>
-            <li>Pandas</li>
-            <li>scikit-learn</li>
-          </ul>
-        </div>
-
-        <div class="skill-group">
-          <h4>Infra &amp; Tools</h4>
-          <ul class="skill-list">
-            <li>Git</li>
-            <li>GitHub</li>
-            <li>Docker</li>
-            <li>Vercel</li>
-            <li>Render</li>
-            <li>Google Cloud Run</li>
-          </ul>
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- ─── Contact ─── -->
-    <section id="contact" class="section section-contact reveal">
-      <div class="section-heading">
-        <span class="section-index">04</span>
-        <h2>Get in touch</h2>
-      </div>
-
-      <p class="about-text">
-        Open to backend, Python, and AI-focused internships and freelance opportunities.
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <p class="legend">
+        <span class="lg lg-b"></span> used in a project above
+        <span class="lg lg-f"></span> lighter use or still learning
       </p>
 
-      <div class="contact-links">
-        <a href="mailto:ankit.ydv989@gmail.com">ankit.ydv989@gmail.com <span>↗</span></a>
-        <a
-          href="https://github.com/ankit-yadav-03"
-          target="_blank"
-          rel="noopener noreferrer"
-        >github.com/ankit-yadav-03 <span>↗</span></a>
-        <a
-          href="https://www.linkedin.com/in/ankit-yadav-72014b378"
-          target="_blank"
-          rel="noopener noreferrer"
-        >linkedin.com/in/ankit-yadav <span>↗</span></a>
+      <dl class="skills">
+        <div>
+          <dt>Languages</dt>
+          <dd><ul>
+            <li class="b">Python</li><li class="b">JavaScript</li><li class="b">SQL</li>
+            <li class="f">C++</li><li class="f">C</li>
+          </ul></dd>
+        </div>
+        <div>
+          <dt>Backend</dt>
+          <dd><ul>
+            <li class="b">FastAPI</li><li class="b">asyncio</li><li class="b">REST APIs</li><li class="b">WebSockets</li>
+            <li class="b">PostgreSQL</li><li class="b">SQLite</li><li class="b">Prometheus metrics</li>
+          </ul></dd>
+        </div>
+        <div>
+          <dt>AI and agents</dt>
+          <dd><ul>
+            <li class="b">LLM integration</li><li class="b">Gemini API</li><li class="b">Ollama</li><li class="b">LLM routing with fallback</li>
+            <li class="b">Multi-agent orchestration</li><li class="b">ChromaDB</li><li class="b">Playwright scraping</li>
+            <li class="f">RAG pipelines</li><li class="f">OpenAI API</li>
+          </ul></dd>
+        </div>
+        <div>
+          <dt>Media and data</dt>
+          <dd><ul>
+            <li class="b">OpenCV</li><li class="b">NumPy</li><li class="b">FFmpeg</li>
+            <li class="f">scikit-learn</li>
+          </ul></dd>
+        </div>
+        <div>
+          <dt>Frontend</dt>
+          <dd><ul>
+            <li class="b">HTML and CSS</li><li class="b">Vanilla JavaScript</li><li class="b">Responsive design</li>
+            <li class="f">Next.js</li><li class="f">Tailwind CSS</li>
+          </ul></dd>
+        </div>
+        <div>
+          <dt>Engineering practice</dt>
+          <dd><ul>
+            <li class="b">Git and GitHub</li><li class="b">pytest</li><li class="b">GitHub Actions</li><li class="b">PyPI publishing</li>
+            <li class="b">Docker</li><li class="b">Vercel</li><li class="b">Render</li>
+            <li class="f">Google Cloud Run</li><li class="f">Supabase</li>
+          </ul></dd>
+        </div>
+      </dl>
+    </section>
+
+
+    <!-- Credentials -->
+    <section id="credentials" class="section">
+      <h2>Credentials</h2>
+      <div class="creds">
+        <div>
+          <h3>Open source</h3>
+          <p><strong>streamguard-asyncio</strong>, author and maintainer. Version 0.1.0 on PyPI under the MIT licence.</p>
+          <p class="links">
+            <a href="https://pypi.org/project/streamguard-asyncio/" target="_blank" rel="noopener noreferrer">View on PyPI</a>
+          </p>
+        </div>
+        <div>
+          <h3>Student society</h3>
+          <p><strong>E-Cell DTU</strong>, member of the Technical Department since December 2026.</p>
+        </div>
+        <div>
+          <h3>Certifications</h3>
+          <ul class="cert-list">
+            <li>
+              Master Agentic Engineering and Workflow Automation, Scaler
+              <a href="https://moonshot.scaler.com/s/sl/SuVQqv0euV" target="_blank" rel="noopener noreferrer">Verify</a>
+            </li>
+            <li>
+              Designing Scalable RAG Pipelines, Scaler
+              <a href="https://moonshot.scaler.com/s/sl/dNH35nTZSE" target="_blank" rel="noopener noreferrer">Verify</a>
+            </li>
+            <li>
+              Optimize Agent Behaviour, Google
+              <a href="https://www.skills.google/public_profiles/628d67d9-0ab3-45d8-9b40-6142dd378c3a/badges/28903290" target="_blank" rel="noopener noreferrer">Verify</a>
+            </li>
+          </ul>
+        </div>
       </div>
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact" class="section section-last">
+      <h2>Contact</h2>
+      <p class="contact-lede">
+        Open to backend, Python and AI engineering internships and freelance work. Email is the
+        fastest way to reach me.
+      </p>
+      <p class="contact-mail">
+        <a href="mailto:ankit.ydv989@gmail.com">ankit.ydv989@gmail.com</a>
+      </p>
+      <p class="links contact-links">
+        <a href="https://github.com/Ankit-Yadav-03" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ankit-yadav-72014b378" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="Ankit_Yadav_Resume.pdf" download>Resume (PDF)</a>
+      </p>
     </section>
 
   </main>
 
-  <footer>
-    <p>© <span id="year">2026</span> Ankit Yadav</p>
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Ankit Yadav. Numbers last checked December 2026.</p>
   </footer>
 
   <script src="script.js"></script>
