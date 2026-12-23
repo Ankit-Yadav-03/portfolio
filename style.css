@@ -205,8 +205,8 @@ h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); letter-spacing: -0.035em; line-heigh
 .notes li::marker { color: var(--line); }
 
 .subhead { margin: 56px 0 8px; padding-top: 32px; border-top: 1px solid var(--line); font-size: 1.1rem; color: var(--dim); }
-#krayadhi, #receivables { display: block; border-top: 0; padding: 20px 0; }
-#krayadhi h3, #receivables h3 { font-size: 1.15rem; }
+#krayadhi, #ledgerline, #receivables { display: block; border-top: 0; padding: 20px 0; }
+#krayadhi h3, #ledgerline h3, #receivables h3 { font-size: 1.15rem; }
 .work-compact .desc { max-width: 70ch; margin-bottom: 14px; }
 
 /* Skills */
