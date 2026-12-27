@@ -126,4 +126,158 @@
       } else { fail(); }
     });
   });
+
+  /* Cinematic text reveal */
+  if (!reduced) {
+    var h1 = $(".hero h1");
+    if (h1) {
+      var text = h1.textContent;
+      h1.textContent = "";
+      Array.prototype.forEach.call(text, function (ch, i) {
+        var span = document.createElement("span");
+        span.className = ch === " " ? "split-char split-space" : "split-char";
+        span.style.setProperty("--char-index", i);
+        span.innerHTML = ch === " " ? "&nbsp;" : ch;
+        h1.appendChild(span);
+      });
+    }
+
+    $$(".section h2").forEach(function (heading) {
+      heading.classList.add("section-heading");
+    });
+  }
+
+  /* Coordinated section and work reveals */
+  if ("IntersectionObserver" in window) {
+    var sectionIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("in");
+        sectionIO.unobserve(entry.target);
+      });
+    }, { threshold: 0.14, rootMargin: "0px 0px -8% 0px" });
+    $$(".section-heading, .work").forEach(function (el) { sectionIO.observe(el); });
+  } else {
+    $$(".section-heading, .work").forEach(function (el) { el.classList.add("in"); });
+  }
+
+  /* Lightweight pointer atmosphere */
+  if (!reduced) {
+    var light = $(".cursor-light");
+    var mouseX = window.innerWidth * 0.5;
+    var mouseY = window.innerHeight * 0.18;
+    var lightX = mouseX;
+    var lightY = mouseY;
+
+    window.addEventListener("pointermove", function (e) {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      document.documentElement.style.setProperty("--mx", (mouseX / window.innerWidth * 100).toFixed(2) + "%");
+      document.documentElement.style.setProperty("--my", (mouseY / window.innerHeight * 100).toFixed(2) + "%");
+    }, { passive: true });
+
+    function lightLoop() {
+      lightX += (mouseX - lightX) * 0.08;
+      lightY += (mouseY - lightY) * 0.08;
+      if (light) light.style.transform = "translate3d(" + (lightX - 140) + "px," + (lightY - 140) + "px,0)";
+      requestAnimationFrame(lightLoop);
+    }
+    lightLoop();
+
+    var stream = $("#stream");
+    if (stream) {
+      stream.addEventListener("pointermove", function (e) {
+        var rect = stream.getBoundingClientRect();
+        var x = e.clientX - rect.left;
+        var y = e.clientY - rect.top;
+        stream.style.setProperty("--sx", x + "px");
+        stream.style.setProperty("--sy", y + "px");
+        if (window.matchMedia("(pointer:fine)").matches) {
+          var rx = ((y / rect.height) - 0.5) * -3;
+          var ry = ((x / rect.width) - 0.5) * 3;
+          stream.style.transform = "perspective(900px) rotateX(" + rx + "deg) rotateY(" + ry + "deg)";
+        }
+      }, { passive: true });
+      stream.addEventListener("pointerleave", function () {
+        stream.style.transform = "";
+      });
+    }
+
+    if (window.matchMedia("(pointer:fine)").matches) {
+      $$(".hero-actions .btn, .chip, .copy").forEach(function (el) {
+        el.addEventListener("pointermove", function (e) {
+          var rect = el.getBoundingClientRect();
+          var dx = e.clientX - (rect.left + rect.width / 2);
+          var dy = e.clientY - (rect.top + rect.height / 2);
+          el.style.transform = "translate3d(" + (dx * 0.12) + "px," + (dy * 0.16) + "px,0)";
+        });
+        el.addEventListener("pointerleave", function () {
+          el.style.transform = "";
+        });
+      });
+    }
+  }
+
+  /* Sparse atmospheric particles: no continuous animation when off-screen */
+  if (!reduced && window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+    var canvas = $("#ambientCanvas");
+    var ctx = canvas && canvas.getContext ? canvas.getContext("2d") : null;
+    var particles = [];
+    var canvasVisible = true;
+    var frame = 0;
+
+    function sizeCanvas() {
+      if (!canvas) return;
+      var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      canvas.width = Math.floor(window.innerWidth * dpr);
+      canvas.height = Math.floor(window.innerHeight * dpr);
+      canvas.style.width = window.innerWidth + "px";
+      canvas.style.height = window.innerHeight + "px";
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var count = window.innerWidth < 640 ? 12 : 24;
+      particles = [];
+      for (var i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * window.innerWidth,
+          y: Math.random() * window.innerHeight,
+          r: Math.random() * 1.1 + 0.25,
+          vx: (Math.random() - 0.5) * 0.08,
+          vy: -(Math.random() * 0.12 + 0.025),
+          alpha: Math.random() * 0.22 + 0.05
+        });
+      }
+    }
+
+    function drawParticles() {
+      if (!canvasVisible) return;
+      ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+      particles.forEach(function (p) {
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.y < -4) { p.y = window.innerHeight + 4; p.x = Math.random() * window.innerWidth; }
+        if (p.x < -4) p.x = window.innerWidth + 4;
+        if (p.x > window.innerWidth + 4) p.x = -4;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(160,169,174," + p.alpha + ")";
+        ctx.fill();
+      });
+      frame = requestAnimationFrame(drawParticles);
+    }
+
+    if (canvas && ctx) {
+      sizeCanvas();
+      window.addEventListener("resize", sizeCanvas);
+      document.addEventListener("visibilitychange", function () {
+        canvasVisible = !document.hidden;
+        if (canvasVisible) {
+          cancelAnimationFrame(frame);
+          frame = requestAnimationFrame(drawParticles);
+        } else {
+          cancelAnimationFrame(frame);
+        }
+      });
+      drawParticles();
+    }
+  }
 })();
